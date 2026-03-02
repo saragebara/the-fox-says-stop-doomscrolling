@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "beautiful delightful fox who wants the best for you",
+  "version": "1.0",
+  "description": "this creature of love and delight will allow you 2 minutes of being unproductive before gracing you with its overwhelming presence",
+  "content_scripts": [
+    {
+      "js": ["scripts/content.js"],
+      "matches": [
+        "https://x.com/home/*",
+        "https://www.youtube.com/shorts/*",
+        "https://www.tiktok.com/*",
+        "https://www.instagram.com/*"
+      ]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["heroic_fox.jpg"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
+
