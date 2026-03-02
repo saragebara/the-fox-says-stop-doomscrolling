@@ -16,7 +16,7 @@
   ],
   "web_accessible_resources": [
     {
-      "resources": ["heroic_fox.jpg"],
+      "resources": ["heroic_fox.jpg, arctic_wind_noise.mp3"],
       "matches": ["<all_urls>"]
     }
   ]
